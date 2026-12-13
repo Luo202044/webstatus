@@ -38,66 +38,66 @@
       "domain": "classin.xn--bgtt50a8xt.top",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 919,
-      "checked_at": "2026-12-13T00:00:38.810348Z",
+      "response_time_ms": 905,
+      "checked_at": "2026-12-13T01:00:46.816483Z",
       "error": null
     },
     {
       "domain": "api.xn--bgtt50a8xt.top",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 416,
-      "checked_at": "2026-12-13T00:00:39.226540Z",
+      "response_time_ms": 288,
+      "checked_at": "2026-12-13T01:00:47.104631Z",
       "error": null
     },
     {
       "domain": "blackblue.xn--bgtt50a8xt.top",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 231,
-      "checked_at": "2026-12-13T00:00:39.457986Z",
+      "response_time_ms": 209,
+      "checked_at": "2026-12-13T01:00:47.313439Z",
       "error": null
     },
     {
       "domain": "cla.66ghz.com",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 574,
-      "checked_at": "2026-12-13T00:00:40.031796Z",
+      "response_time_ms": 610,
+      "checked_at": "2026-12-13T01:00:47.923208Z",
       "error": null
     },
     {
       "domain": "rooma.mydiscussion.net",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 585,
-      "checked_at": "2026-12-13T00:00:40.617241Z",
+      "response_time_ms": 572,
+      "checked_at": "2026-12-13T01:00:48.494775Z",
       "error": null
     },
     {
       "domain": "sjw.66ghz.com",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 585,
-      "checked_at": "2026-12-13T00:00:41.202524Z",
+      "response_time_ms": 567,
+      "checked_at": "2026-12-13T01:00:49.061516Z",
       "error": null
     },
     {
       "domain": "ai.api.xn--bgtt50a8xt.top/",
       "status_code": null,
       "ok": false,
-      "response_time_ms": 85,
-      "checked_at": "2026-12-13T00:00:41.287094Z",
+      "response_time_ms": 24,
+      "checked_at": "2026-12-13T01:00:49.085141Z",
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
     },
     {
       "domain": "www.idcjk.com",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 190,
-      "checked_at": "2026-12-13T00:00:41.477553Z",
+      "response_time_ms": 130,
+      "checked_at": "2026-12-13T01:00:49.215603Z",
       "error": null
     }
   ],
-  "updated_at": "2026-12-13T00:00:41.477570Z"
+  "updated_at": "2026-12-13T01:00:49.215618Z"
 }
