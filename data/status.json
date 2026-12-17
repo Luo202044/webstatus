@@ -38,32 +38,32 @@
       "domain": "classin.xn--bgtt50a8xt.top",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 1099,
-      "checked_at": "2026-12-17T07:00:31.511738Z",
+      "response_time_ms": 946,
+      "checked_at": "2026-12-17T08:00:39.401163Z",
       "error": null
     },
     {
       "domain": "api.xn--bgtt50a8xt.top",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 370,
-      "checked_at": "2026-12-17T07:00:31.881708Z",
+      "response_time_ms": 313,
+      "checked_at": "2026-12-17T08:00:39.714591Z",
       "error": null
     },
     {
       "domain": "blackblue.xn--bgtt50a8xt.top",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 246,
-      "checked_at": "2026-12-17T07:00:32.127927Z",
+      "response_time_ms": 183,
+      "checked_at": "2026-12-17T08:00:39.897488Z",
       "error": null
     },
     {
       "domain": "cla.66ghz.com",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 552,
-      "checked_at": "2026-12-17T07:00:32.679561Z",
+      "response_time_ms": 489,
+      "checked_at": "2026-12-17T08:00:40.386216Z",
       "error": null
     },
     {
@@ -71,33 +71,33 @@
       "status_code": 200,
       "ok": true,
       "response_time_ms": 595,
-      "checked_at": "2026-12-17T07:00:33.274409Z",
+      "checked_at": "2026-12-17T08:00:40.981671Z",
       "error": null
     },
     {
       "domain": "sjw.66ghz.com",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 680,
-      "checked_at": "2026-12-17T07:00:33.954322Z",
+      "response_time_ms": 590,
+      "checked_at": "2026-12-17T08:00:41.571499Z",
       "error": null
     },
     {
       "domain": "ai.api.xn--bgtt50a8xt.top/",
       "status_code": null,
       "ok": false,
-      "response_time_ms": 57,
-      "checked_at": "2026-12-17T07:00:34.011494Z",
+      "response_time_ms": 78,
+      "checked_at": "2026-12-17T08:00:41.649173Z",
       "error": "<urlopen error [Errno -5] No address associated with hostname>"
     },
     {
       "domain": "www.idcjk.com",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 273,
-      "checked_at": "2026-12-17T07:00:34.284476Z",
+      "response_time_ms": 171,
+      "checked_at": "2026-12-17T08:00:41.819891Z",
       "error": null
     }
   ],
-  "updated_at": "2026-12-17T07:00:34.284494Z"
+  "updated_at": "2026-12-17T08:00:41.819907Z"
 }
