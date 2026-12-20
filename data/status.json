@@ -38,66 +38,66 @@
       "domain": "classin.xn--bgtt50a8xt.top",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 720,
-      "checked_at": "2026-12-20T08:00:35.585062Z",
+      "response_time_ms": 954,
+      "checked_at": "2026-12-20T09:00:29.422755Z",
       "error": null
     },
     {
       "domain": "api.xn--bgtt50a8xt.top",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 245,
-      "checked_at": "2026-12-20T08:00:35.829746Z",
+      "response_time_ms": 497,
+      "checked_at": "2026-12-20T09:00:29.919791Z",
       "error": null
     },
     {
       "domain": "blackblue.xn--bgtt50a8xt.top",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 239,
-      "checked_at": "2026-12-20T08:00:36.069199Z",
+      "response_time_ms": 130,
+      "checked_at": "2026-12-20T09:00:30.049506Z",
       "error": null
     },
     {
       "domain": "cla.66ghz.com",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 687,
-      "checked_at": "2026-12-20T08:00:36.756260Z",
+      "response_time_ms": 470,
+      "checked_at": "2026-12-20T09:00:30.519994Z",
       "error": null
     },
     {
       "domain": "rooma.mydiscussion.net",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 711,
-      "checked_at": "2026-12-20T08:00:37.467013Z",
+      "response_time_ms": 535,
+      "checked_at": "2026-12-20T09:00:31.055197Z",
       "error": null
     },
     {
       "domain": "sjw.66ghz.com",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 657,
-      "checked_at": "2026-12-20T08:00:38.123756Z",
+      "response_time_ms": 522,
+      "checked_at": "2026-12-20T09:00:31.577051Z",
       "error": null
     },
     {
       "domain": "ai.api.xn--bgtt50a8xt.top/",
       "status_code": null,
       "ok": false,
-      "response_time_ms": 48,
-      "checked_at": "2026-12-20T08:00:38.171868Z",
-      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+      "response_time_ms": 231,
+      "checked_at": "2026-12-20T09:00:31.808031Z",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "domain": "www.idcjk.com",
       "status_code": 200,
       "ok": true,
-      "response_time_ms": 175,
-      "checked_at": "2026-12-20T08:00:38.346424Z",
+      "response_time_ms": 123,
+      "checked_at": "2026-12-20T09:00:31.931406Z",
       "error": null
     }
   ],
-  "updated_at": "2026-12-20T08:00:38.346439Z"
+  "updated_at": "2026-12-20T09:00:31.931420Z"
 }
